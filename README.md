@@ -27,4 +27,4 @@ My [class work](https://kawlows.github.io/ds-portfolio/#class-work) covers forec
 
 Python, PyTorch, scikit-learn, pandas, SQL and some R. On the hardware side, Raspberry Pi, ESP32 and networking.
 
-Outside class I play Tekken for TRACE USTP. I placed third at Alliance Games Mindanao in 2026.
+Outside class I play Tekken for TRACE USTP. I placed third at Alliance Games Mindanao in 2026. I also [analysed 671,349 ranked matches](https://kawlows.github.io/ds-portfolio/tekken/) to see whether the matchup really decides who wins.
