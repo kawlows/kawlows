@@ -1,0 +1,30 @@
+![A dark banner with a sound recording from a poultry pen drawn in yellow. It reads: Data science student at USTP, open to 2027 internships.](images/banner.png)
+
+I'm Karl, a fourth-year data science student at USTP Cagayan de Oro. I build machine learning projects in Python, and I also work on the hardware and networks they run on.
+
+**[See my portfolio](https://kawlows.github.io/ds-portfolio/)** &nbsp;·&nbsp; **[Email me](mailto:gaca.karlmichael@gmail.com)**
+
+## Projects
+
+<table>
+  <tr>
+    <td width="280"><img src="images/sonara.jpg" width="260" alt="Spectrogram of a recording from a poultry pen"></td>
+    <td><b>SONARA</b><br>Listens to chickens and flags sounds of respiratory distress, using ESP32 microphones and a neural network on a Raspberry Pi. <a href="https://www.ustp.edu.ph/ustp-team-sonara-wins-best-project-of-the-year-at-2026-bpi-dost-innovation-awards-marking-back-to-back-wins-for-data-science/">Best Project of the Year</a> at the 2026 BPI-DOST Innovation Awards. Team project.</td>
+  </tr>
+  <tr>
+    <td><img src="images/rice-leaf.jpg" width="260" alt="A rice plant with blast, beside a heatmap over the damaged leaf"></td>
+    <td><b>Rice leaf disease classifier</b><br>Names nine rice diseases and pests from a photo. <a href="https://huggingface.co/spaces/kawlows/rice-leaf-disease-classifier">Try the demo</a> in your browser or <a href="https://github.com/kawlows/DS411_RiceLeafCNN">read the code</a>. Team project.</td>
+  </tr>
+  <tr>
+    <td><img src="images/nikita.jpg" width="260" alt="Nikita's start screen"></td>
+    <td><b>Nikita</b><br>A study tutor for medical and pharmacy students that runs on your own computer. I'm rebuilding it now, so the code isn't public yet.</td>
+  </tr>
+</table>
+
+My [class work](https://kawlows.github.io/ds-portfolio/#class-work) covers forecasting, sentiment analysis, regression and neural networks.
+
+## What I work with
+
+Python, PyTorch, scikit-learn, pandas, SQL and some R. On the hardware side, Raspberry Pi, ESP32 and networking.
+
+Outside class I play Tekken for TRACE USTP. I placed third at Alliance Games Mindanao in 2026.
