@@ -19,6 +19,10 @@ I'm Karl, a fourth-year data science student at USTP Cagayan de Oro. I build mac
     <td><img src="images/nikita.jpg" width="260" alt="Nikita's quiz page with a real exam question to answer"></td>
     <td><b>Nikita</b><br>A study tutor for medical and pharmacy students. Answer real exam questions and see if you beat the AI. The full version chats and runs on your own computer.<br><a href="https://kawlows.github.io/nikita/">Take the quiz</a> and <a href="https://github.com/kawlows/nikita">see the code</a></td>
   </tr>
+  <tr>
+    <td><img src="images/tekken.jpg" width="260" alt="Versus screen with King at 47% and Roger at 53%"></td>
+    <td><b>Tekken 8 match analysis</b><br>Does the matchup decide who wins? I tested it on 671,349 ranked matches, and the rating gap mattered far more.<br><a href="https://kawlows.github.io/ds-portfolio/tekken/">Pick a fight</a> and <a href="https://github.com/kawlows/ds-portfolio/tree/main/tekken">see the code</a></td>
+  </tr>
 </table>
 
 My [class work](https://kawlows.github.io/ds-portfolio/#class-work) covers forecasting, sentiment analysis, regression and neural networks.
@@ -27,4 +31,8 @@ My [class work](https://kawlows.github.io/ds-portfolio/#class-work) covers forec
 
 Python, PyTorch, scikit-learn, pandas, SQL and some R. On the hardware side, Raspberry Pi, ESP32 and networking.
 
-Outside class I play Tekken for TRACE USTP. I placed third at Alliance Games Mindanao in 2026. I also [analysed 671,349 ranked matches](https://kawlows.github.io/ds-portfolio/tekken/) to see whether the matchup really decides who wins.
+## Outside class
+
+I play guitar. I'm also vice president internal of USTP Playmakers, after serving as its president, and I received the Leadership Award at Kahanas, USTP's arts and culture awards, in 2025 and 2026.
+
+I'm on the Tekken varsity team at TRACE USTP too, and placed third at Alliance Games Mindanao in 2026.
