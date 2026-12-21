@@ -1,4 +1,4 @@
-![A dark banner with a sound recording from a poultry pen drawn in yellow. It reads: Data science student at USTP, open to 2027 internships.](images/banner.png)
+![A dark banner with a sound recording from a poultry pen drawn in yellow. It reads: Data science student at USTP.](images/banner.png)
 
 I'm Karl, a fourth-year data science student at USTP Cagayan de Oro. I build machine learning projects in Python, and I also work on the hardware and networks they run on.
 
