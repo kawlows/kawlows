@@ -12,7 +12,7 @@ I'm Karl, a fourth-year data science student at USTP Cagayan de Oro. I build mac
     <td><b>SONARA</b><br>Listens to chickens and flags sounds of respiratory distress, using ESP32 microphones and a neural network on a Raspberry Pi. <a href="https://www.ustp.edu.ph/ustp-team-sonara-wins-best-project-of-the-year-at-2026-bpi-dost-innovation-awards-marking-back-to-back-wins-for-data-science/">Best Project of the Year</a> at the 2026 BPI-DOST Innovation Awards. Team project.</td>
   </tr>
   <tr>
-    <td><img src="images/rice-leaf.jpg" width="260" alt="A rice plant with blast, beside a heatmap over the damaged leaf"></td>
+    <td><img src="images/rice-leaf.jpg" width="260" alt="The demo naming rice blast, with a heatmap over the damaged leaf, in front of the Batad rice terraces"></td>
     <td><b>Rice leaf disease classifier</b><br>Names nine rice diseases and pests from a photo. <a href="https://huggingface.co/spaces/kawlows/rice-leaf-disease-classifier">Try the demo</a> in your browser or <a href="https://github.com/kawlows/DS411_RiceLeafCNN">read the code</a>. Team project.</td>
   </tr>
   <tr>
@@ -36,3 +36,5 @@ Python, PyTorch, scikit-learn, pandas, SQL and some R. On the hardware side, Ras
 I play guitar. I'm also vice president internal of USTP Playmakers, after serving as its president, and I received the Leadership Award at Kahanas, USTP's arts and culture awards, in 2025 and 2026.
 
 I'm on the Tekken varsity team at TRACE USTP too, and placed third at Alliance Games Mindanao in 2026.
+
+<sub><a href="https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-03.jpg">Rice terraces photo</a> by CEphoto, Uwe Aranas, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, cropped.</sub>
