@@ -16,8 +16,8 @@ I'm Karl, a fourth-year data science student at USTP Cagayan de Oro. I build mac
     <td><b>Rice leaf disease classifier</b><br>Names nine rice diseases and pests from a photo. <a href="https://huggingface.co/spaces/kawlows/rice-leaf-disease-classifier">Try the demo</a> in your browser or <a href="https://github.com/kawlows/DS411_RiceLeafCNN">read the code</a>. Team project.</td>
   </tr>
   <tr>
-    <td><img src="images/nikita.jpg" width="260" alt="Nikita's quiz page with a real exam question to answer"></td>
-    <td><b>Nikita</b><br>A study tutor for medical and pharmacy students. Answer real exam questions and see if you beat the AI. The full version chats and runs on your own computer.<br><a href="https://kawlows.github.io/nikita/">Take the quiz</a> and <a href="https://github.com/kawlows/nikita">see the code</a></td>
+    <td><img src="images/nikita.jpg" width="260" alt="Nikita's first screen, with six subjects beside a drawing of a foxglove"></td>
+    <td><b>Nikita</b><br>A study tutor for medical and pharmacy students. It got 153 of 210 real exam questions right, up from 99 with its first model.<br><a href="https://nikita.kawlows.workers.dev/">Study with it</a>, <a href="https://kawlows.github.io/nikita/">try to beat it</a> or <a href="https://github.com/kawlows/nikita">see the code</a></td>
   </tr>
   <tr>
     <td><img src="images/tekken.jpg" width="260" alt="Versus screen with King at 47% and Roger at 53%"></td>
